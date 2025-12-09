@@ -7,64 +7,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c4ab1feb-9c65-498e-8545-682ff615d67a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/DataEngineering.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/jupyter-settings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/other.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/other/archive.zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/other/archive/original_dataset.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/other/archive/test.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/other/archive/train.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/other/感知机.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/other/欺诈交易预测数据集.zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task1/SparkTest.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task1/iris.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/PS_20174392719_1491204439457_log.csv" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/PS_20174392719_1491204439457_log.csv.zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/metadata/._SUCCESS.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/metadata/.part-00000.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/metadata/_SUCCESS" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/metadata/part-00000" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/0_StringIndexer_c3fe9d661021/data/._SUCCESS.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/0_StringIndexer_c3fe9d661021/data/.part-00000-345fba81-f5f2-4e77-a060-4a3b93255f5f-c000.snappy.parquet.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/0_StringIndexer_c3fe9d661021/data/_SUCCESS" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/0_StringIndexer_c3fe9d661021/data/part-00000-345fba81-f5f2-4e77-a060-4a3b93255f5f-c000.snappy.parquet" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/0_StringIndexer_c3fe9d661021/metadata/._SUCCESS.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/0_StringIndexer_c3fe9d661021/metadata/.part-00000.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/0_StringIndexer_c3fe9d661021/metadata/_SUCCESS" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/0_StringIndexer_c3fe9d661021/metadata/part-00000" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/1_VectorAssembler_2880aa04470d/metadata/._SUCCESS.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/1_VectorAssembler_2880aa04470d/metadata/.part-00000.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/1_VectorAssembler_2880aa04470d/metadata/_SUCCESS" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/1_VectorAssembler_2880aa04470d/metadata/part-00000" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/2_StandardScaler_e06775dd7cba/data/._SUCCESS.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/2_StandardScaler_e06775dd7cba/data/.part-00000-a9b20a9b-dcb4-4a39-b8fa-905709c41422-c000.snappy.parquet.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/2_StandardScaler_e06775dd7cba/data/_SUCCESS" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/2_StandardScaler_e06775dd7cba/data/part-00000-a9b20a9b-dcb4-4a39-b8fa-905709c41422-c000.snappy.parquet" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/2_StandardScaler_e06775dd7cba/metadata/._SUCCESS.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/2_StandardScaler_e06775dd7cba/metadata/.part-00000.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/2_StandardScaler_e06775dd7cba/metadata/_SUCCESS" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/2_StandardScaler_e06775dd7cba/metadata/part-00000" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/data/._SUCCESS.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/data/.part-00000-88df6cf2-83b4-4885-955b-5e5301fad483-c000.snappy.parquet.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/data/_SUCCESS" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/data/part-00000-88df6cf2-83b4-4885-955b-5e5301fad483-c000.snappy.parquet" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/metadata/._SUCCESS.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/metadata/.part-00000.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/metadata/_SUCCESS" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/metadata/part-00000" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/treesMetadata/._SUCCESS.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/treesMetadata/.part-00000-ccfb6e2d-7d33-47e7-8940-bcef1f372803-c000.snappy.parquet.crc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/treesMetadata/_SUCCESS" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/best_fraud_detection_model/stages/3_GBTClassifier_a1f28fd2d88d/treesMetadata/part-00000-ccfb6e2d-7d33-47e7-8940-bcef1f372803-c000.snappy.parquet" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/task2/task2.ipynb" beforeDir="false" />
+    <list default="true" id="c4ab1feb-9c65-498e-8545-682ff615d67a" name="Changes" comment="Changes">
+      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" afterPath="$PROJECT_DIR$/.gitattributes" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -81,6 +26,7 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SWAP_SIDES_IN_COMPARE_BRANCHES" value="true" />
     <option name="UPDATE_TYPE" value="REBASE" />
   </component>
   <component name="GitHubPullRequestSearchHistory"><![CDATA[{
@@ -102,6 +48,7 @@
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="33GzKEtFA1rrOpzrK9JUJE9VJbh" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -112,6 +59,7 @@
     "Python.SparkTest.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "ToolWindowPython 软件包.ShowToolbar": "false",
+    "git-widget-placeholder": "test",
     "last_opened_file_path": "/Users/liuhaitao/PycharmProjects/DataEngineering",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -209,12 +157,25 @@
       <workItem from="1764237930512" duration="71000" />
       <workItem from="1764238014357" duration="39000" />
       <workItem from="1764238072369" duration="18622000" />
-      <workItem from="1765007335245" duration="46786000" />
+      <workItem from="1765007335245" duration="48022000" />
     </task>
+    <task id="LOCAL-00001" summary="Changes">
+      <option name="closed" value="true" />
+      <created>1765256297655</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1765256297655</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Changes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Changes" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/DataEngineering$SparkTest.coverage" NAME="SparkTest 覆盖结果" MODIFIED="1764127923430" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
