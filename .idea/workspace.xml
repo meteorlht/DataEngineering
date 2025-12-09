@@ -74,8 +74,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Python Script" />
         <option value="Jupyter Notebook" />
+        <option value="Python Script" />
       </list>
     </option>
   </component>
@@ -209,7 +209,7 @@
       <workItem from="1764237930512" duration="71000" />
       <workItem from="1764238014357" duration="39000" />
       <workItem from="1764238072369" duration="18622000" />
-      <workItem from="1765007335245" duration="42743000" />
+      <workItem from="1765007335245" duration="46786000" />
     </task>
     <servers />
   </component>
